@@ -1,0 +1,377 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FAFBF8 0%, #F5F7FF 100%);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #2D7D5C 0%, #4CAF7A 100%);
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+.hero-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.hero .subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+.hero .intro {
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+/* Video Section */
+.video-section {
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #FAFBF8 0%, #F0F2C7 100%);
+}
+
+.video-section h2 {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2D7D5C;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.video-wrapper {
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #000;
+}
+
+.video-description {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Core Message */
+.core-message {
+  padding: 3rem 2rem;
+  background: linear-gradient(180deg, #FAFBF8 0%, #E8F5E9 100%);
+}
+
+.message-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F5FFFE 100%);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(232, 136, 74, 0.15);
+  border-left: 5px solid #E8884A;
+}
+
+.message-card p {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Three Themes */
+.themes {
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #F0F2C7 0%, #E8F5E9 100%);
+}
+
+.themes h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.themes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.theme-card {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F5FFFE 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(45, 125, 92, 0.2);
+}
+
+.theme-card h3 {
+  font-size: 1.4rem;
+  color: #2D7D5C;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.theme-card p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Policy Questions */
+.policy-questions {
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #E8F5E9 0%, #F5F7FF 100%);
+}
+
+.policy-questions h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #333;
+}
+
+.questions-list {
+  max-width: 900px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+}
+
+.questions-list li {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F5FFFE 100%);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #E8884A;
+  color: #333;
+  line-height: 1.6;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.questions-list li:hover {
+  box-shadow: 0 4px 15px rgba(45, 125, 92, 0.15);
+}
+
+/* Report Section */
+.report-section {
+  padding: 3.5rem 2rem;
+  background: linear-gradient(180deg, #F5F7FF 0%, #F0F2C7 100%);
+}
+
+.report-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #F5FFFE 0%, #F0F2C7 50%, #E8F5E9 100%);
+  border-radius: 12px;
+  border: 2px solid #D4EAD4;
+}
+
+.report-card p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.report-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #E8884A 0%, #D97E3A 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(232, 136, 74, 0.3);
+}
+
+.report-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(232, 136, 74, 0.4);
+}
+
+.report-button:active {
+  transform: translateY(-1px);
+}
+
+/* Footer */
+.footer {
+  background-color: #333;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero .intro {
+    font-size: 0.95rem;
+  }
+
+  .video-section h2,
+  .themes h2,
+  .policy-questions h2 {
+    font-size: 1.6rem;
+  }
+
+  .message-card {
+    padding: 1.5rem;
+  }
+
+  .message-card p {
+    font-size: 1.1rem;
+  }
+
+  .theme-card {
+    padding: 1.5rem;
+  }
+
+  .theme-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .theme-card p {
+    font-size: 0.95rem;
+  }
+
+  .questions-list li {
+    padding: 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .report-button {
+    padding: 0.9rem 2rem;
+    font-size: 0.95rem;
+  }
+
+  .container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 3rem 1rem;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero .subtitle {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero .intro {
+    font-size: 0.9rem;
+  }
+
+  .video-section,
+  .themes,
+  .policy-questions {
+    padding: 2.5rem 1rem;
+  }
+
+  .video-section h2,
+  .themes h2,
+  .policy-questions h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .message-card {
+    padding: 1.2rem;
+    border-left-width: 3px;
+  }
+
+  .message-card p {
+    font-size: 1rem;
+  }
+
+  .themes-grid {
+    gap: 1.5rem;
+  }
+
+  .theme-card {
+    padding: 1.2rem;
+  }
+
+  .theme-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .report-card {
+    padding: 1.5rem;
+  }
+
+  .report-card p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .report-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+}
